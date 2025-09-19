@@ -55,8 +55,8 @@ House_Price_Project/
 
 Clone this repository or download the project.
 
-git clone https://github.com/your-username/house-price-prediction.git
-cd house-price-prediction
+git clone https://github.com/Anasmo27/house-price-CV.git
+cd house-price-CV
 
 
 Install dependencies:
